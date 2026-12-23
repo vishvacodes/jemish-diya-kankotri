@@ -251,20 +251,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     8. Render Divya Ashish Family List
-     ------------------------------------------------------------------------ */
-  const renderRows = (targetId, pairs) => {
-    const el = document.getElementById(targetId);
-    if (!el || !pairs) return;
-    el.innerHTML = pairs
-      .map(([left, right]) => `<div class="ashish-row"><span>${left}</span><span>${right}</span></div>`)
-      .join("");
-  };
-  renderRows("ashish-elders", cfg.divyaAshish.elders);
-  renderRows("ashish-couples", cfg.divyaAshish.couples);
-
-  /* ------------------------------------------------------------------------
-     9. Render Memories Photo Slots
+     8. Render Memories Photo Slots
      ------------------------------------------------------------------------ */
   const memoriesEl = document.getElementById("memories-carousel");
   if (memoriesEl) {
